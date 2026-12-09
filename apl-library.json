@@ -1,20 +1,20 @@
 {
-  "name": "rltest",
-  "package": "RLTest",
-  "version": "1.0.0",
-  "title": "مكتبة rltest — مكتبة RLTest للغة APL للغة APL",
-  "description": "مكتبة RLTest للغة APL. كلمات عربية للغة APL تلف حزمة RLTest.",
-  "entry": "rltest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "RLTest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rltest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rltest"
+ "name": "rltest",
+ "package": "RLTest",
+ "version": "1.0.0",
+ "title": "مكتبة rltest للغة APL",
+ "description": "مكتبة RLTest للغة APL. كلمات عربية للغة APL تلف حزمة RLTest.",
+ "entry": "rltest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "RLTest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rltest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rltest"
 }
