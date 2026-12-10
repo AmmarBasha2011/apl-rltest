@@ -3,7 +3,7 @@
  "package": "RLTest",
  "version": "1.0.0",
  "title": "مكتبة rltest للغة APL",
- "description": "مكتبة RLTest للغة APL. كلمات عربية للغة APL تلف حزمة RLTest.",
+ "description": "اختبار وحدات Redis في بيئات متعددة بأسماء عربية: الحالات والتنقيح.",
  "entry": "rltest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
