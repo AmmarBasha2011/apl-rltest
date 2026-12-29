@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة rltest للغة APL
 
 مكتبة RLTest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `RLTest`.
